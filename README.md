@@ -13,4 +13,4 @@
 <img align="center" alt="JAVASCRIPT" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 </div><br>
 
-#### Sou apaixonado por criar soluções que fazem a diferença, sempre colaborando e aprendendo com a equipe para crescer juntos.
+#### Crio soluções que fazem a diferença, sempre colaborando e aprendendo com a equipe para crescer juntos.
