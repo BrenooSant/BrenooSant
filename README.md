@@ -4,7 +4,7 @@
 
 Construo produtos web e mobile inteiros, do banco de dados à tela. Curso Sistemas de Informação no Instituto de Informática da UFG e gosto de problema com regra de negócio de verdade: mensalidade com multa e desconto, conta dividida em centavos, agenda que não pode encavalar.
 
-**[LinkedIn](https://www.linkedin.com/in/breno-santos-9a98b72b1)** · **[brenoosant19@gmail.com](mailto:brenoosant19@gmail.com)**
+**[Portfólio](https://breno-santos.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/breno-santos-9a98b72b1)** · **[brenoosant19@gmail.com](mailto:brenoosant19@gmail.com)**
 
 ## Projetos
 
@@ -26,7 +26,7 @@ Sistema de gestão para escolinhas de futebol: matrícula, chamada do treino, me
   </picture>
 </a>
 
-### [Rachou](https://rachou-sigma.vercel.app)
+### [Rachou](https://rachou.online)
 
 Divide o custo de assinaturas em grupo e cobra cada pessoa por Pix todo mês.
 
@@ -37,7 +37,7 @@ Divide o custo de assinaturas em grupo e cobra cada pessoa por Pix todo mês.
 
 `TypeScript` `Node.js` `Express` `PostgreSQL` `Drizzle` `React`
 
-<a href="https://rachou-sigma.vercel.app">
+<a href="https://rachou.online">
   <img src="imagens/rachou.png" alt="Tela de um grupo no Rachou com quem já pagou, quem aguarda confirmação e quem está pendente">
 </a>
 
